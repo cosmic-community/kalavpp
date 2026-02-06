@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-white text-ink-900;
+  }
+}
+
+@layer components {
+  .badge-commission {
+    @apply bg-purple-100 text-purple-800;
+  }
+  .badge-education {
+    @apply bg-emerald-100 text-emerald-800;
+  }
+  .badge-professional {
+    @apply bg-blue-100 text-blue-800;
+  }
+}
